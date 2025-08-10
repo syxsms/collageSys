@@ -1,0 +1,19 @@
+{% extends 'core/base.html' %}
+{% block title %}Staff - {{ site_info.site_name }}{% endblock %}
+
+{% block content %}
+<h1>Staff Members</h1>
+<div class="row">
+  {% for staff in staff_members %}
+  <div class="col-md-3 mb-3 text-center">
+    {% if staff.photo %}
+    <img src="{{ staff.photo.url }}" alt="{{ staff.name }}" class="img-thumbnail mb-2" style="max-height:150px;">
+    {% endif %}
+    <h5>{{ staff.name }}</h5>
+    <p>{{ staff.role }}</p>
+  </div>
+  {% empty %}
+  <p>No staff members available.</p>
+  {% endfor %}
+</div>
+{% endblock %}

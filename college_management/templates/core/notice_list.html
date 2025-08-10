@@ -1,0 +1,17 @@
+{% extends 'core/base.html' %}
+{% block title %}Notices - {{ site_info.site_name }}{% endblock %}
+
+{% block content %}
+<h1>Notices</h1>
+<ul class="list-group">
+  {% for notice in notices %}
+  <li class="list-group-item">
+    <h5>{{ notice.title }}</h5>
+    <p>{{ notice.content }}</p>
+    <small class="text-muted">{{ notice.date }}</small>
+  </li>
+  {% empty %}
+  <li class="list-group-item">No notices available.</li>
+  {% endfor %}
+</ul>
+{% endblock %}

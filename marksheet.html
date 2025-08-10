@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Marksheet - College Name</title>
+  <style>
+    body {
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      max-width: 700px;
+      margin: 20px auto;
+      padding: 20px;
+      background: #f9f9f9;
+      color: #333;
+    }
+
+    .header {
+      text-align: center;
+      margin-bottom: 30px;
+      position: relative;
+      font-weight: 700;
+      font-size: 28px;
+      letter-spacing: 1.5px;
+      user-select: none;
+    }
+
+    .header img {
+      width: 60px;
+      height: 60px;
+      position: absolute;
+      top: -10px;
+      left: 50%;
+      transform: translateX(-50%);
+      border-radius: 50%;
+      border: 3px solid #007bff;
+      background: white;
+      padding: 5px;
+    }
+
+    .exam-name {
+      text-align: center;
+      font-size: 20px;
+      font-weight: 600;
+      margin-bottom: 20px;
+      color: #0056b3;
+    }
+
+    .student-info {
+      margin-bottom: 20px;
+      font-size: 16px;
+      line-height: 1.5;
+    }
+
+    .student-info span {
+      font-weight: 600;
+    }
+
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      margin-bottom: 25px;
+    }
+
+    table, th, td {
+      border: 1px solid #aaa;
+    }
+
+    th, td {
+      padding: 10px 12px;
+      text-align: center;
+      font-size: 15px;
+    }
+
+    th {
+      background-color: #007bff;
+      color: white;
+    }
+
+    tfoot td {
+      font-weight: 700;
+      font-size: 16px;
+      background-color: #f1f1f1;
+    }
+
+    .signatures {
+      display: flex;
+      justify-content: space-between;
+      margin-top: 50px;
+    }
+
+    .signature-box {
+      width: 45%;
+      border-top: 2px solid #333;
+      padding-top: 5px;
+      font-weight: 600;
+      text-align: center;
+      color: #555;
+      user-select: none;
+    }
+
+    /* Responsive */
+    @media (max-width: 480px) {
+      body {
+        padding: 10px;
+        max-width: 100%;
+      }
+      .header {
+        font-size: 22px;
+      }
+      .header img {
+        width: 50px;
+        height: 50px;
+        top: 0;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <div class="header">
+    College Name
+    <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/0/0e/Official_Logo_of_IIT_Kharagpur.svg/1200px-Official_Logo_of_IIT_Kharagpur.svg.png" alt="College Logo" />
+  </div>
+
+  <div class="exam-name">Final Examination 2025</div>
+
+  <div class="student-info">
+    <div><span>Name:</span> John Doe</div>
+    <div><span>Class:</span> 3 &nbsp;&nbsp;&nbsp; <span>Section:</span> A &nbsp;&nbsp;&nbsp; <span>Roll Number:</span> 25</div>
+  </div>
+
+  <table>
+    <thead>
+      <tr>
+        <th>Subject</th>
+        <th>Full Marks</th>
+        <th>Marks Obtained</th>
+        <th>Grade Obtained</th>
+      </tr>
+    </thead>
+    <tbody id="marksBody">
+      <tr><td>Mathematics</td><td>100</td><td>92</td><td>A+</td></tr>
+      <tr><td>Science</td><td>100</td><td>88</td><td>A</td></tr>
+      <tr><td>English</td><td>100</td><td>85</td><td>A</td></tr>
+      <tr><td>History</td><td>100</td><td>90</td><td>A+</td></tr>
+    </tbody>
+    <tfoot>
+      <tr>
+        <td colspan="2">Total Marks</td>
+        <td>355</td>
+        <td>A+</td>
+      </tr>
+    </tfoot>
+  </table>
+
+  <div class="signatures">
+    <div class="signature-box">Parent's Signature</div>
+    <div class="signature-box">Class Teacher's Signature</div>
+  </div>
+
+</body>
+</html>

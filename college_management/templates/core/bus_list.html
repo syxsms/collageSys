@@ -1,0 +1,28 @@
+{% extends 'core/base.html' %}
+{% block title %}Buses - {{ site_info.site_name }}{% endblock %}
+
+{% block content %}
+<h1>Bus Information</h1>
+<table class="table table-bordered">
+  <thead>
+    <tr>
+      <th>Bus Number</th>
+      <th>Driver Name</th>
+      <th>Contact</th>
+      <th>Route Description</th>
+    </tr>
+  </thead>
+  <tbody>
+    {% for bus in buses %}
+    <tr>
+      <td>{{ bus.bus_number }}</td>
+      <td>{{ bus.driver_name }}</td>
+      <td>{{ bus.contact }}</td>
+      <td>{{ bus.route_description }}</td>
+    </tr>
+    {% empty %}
+    <tr><td colspan="4">No bus info available.</td></tr>
+    {% endfor %}
+  </tbody>
+</table>
+{% endblock %}

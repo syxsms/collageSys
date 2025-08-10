@@ -1,0 +1,20 @@
+{% extends 'core/base.html' %}
+{% block title %}Head of Department - {{ site_info.site_name }}{% endblock %}
+
+{% block content %}
+<h1>Heads of Department</h1>
+<div class="row">
+  {% for hod in hods %}
+  <div class="col-md-4 mb-3 text-center">
+    {% if hod.photo %}
+    <img src="{{ hod.photo.url }}" alt="{{ hod.name }}" class="img-thumbnail mb-2" style="max-height:150px;">
+    {% endif %}
+    <h5>{{ hod.name }}</h5>
+    <p>Department: {{ hod.department }}</p>
+    <p>{{ hod.description|linebreaksbr }}</p>
+  </div>
+  {% empty %}
+  <p>No HOD info available.</p>
+  {% endfor %}
+</div>
+{% endblock %}

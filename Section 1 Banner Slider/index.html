@@ -1,0 +1,1489 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>College Management System</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  
+  <!-- Bootstrap CSS -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <!-- AOS Animation CSS -->
+  <link href="https://unpkg.com/aos@2.3.4/dist/aos.css" rel="stylesheet">
+  <!-- Custom CSS -->
+  <link rel="stylesheet" href="style.css">
+  <style>
+    form > div { margin-bottom: 10px; }
+    label { display: inline-block; width: 120px; font-weight: bold; }
+    input, select { width: 200px; padding: 5px; }
+    button { padding: 8px 16px; margin-top: 10px; }
+    #marksheet { border: 1px solid #ccc; padding: 15px; margin-top: 20px; display: none; }
+    #marksheet h3 { margin-top: 0; }
+    table { width: 100%; border-collapse: collapse; margin-top: 10px; }
+    th, td { border: 1px solid #ddd; padding: 8px; text-align: center; }
+    th { background-color: #f4f4f4; }
+  </style>
+</head>
+<body>
+
+  <!-- Start Header -->
+
+  <header class="bg-primary text-white p-3">
+    <div class="container">
+      <h1 class="m-0">XYZ College</h1>
+    </div>
+  </header>
+
+    <!-- End Header -->
+
+  <!-- start Banner Section -->
+
+  <div id="collegeBanner" class="carousel slide" data-bs-ride="carousel">
+    <div class="carousel-inner">
+      <div class="carousel-item active">
+        <img src="./img/images (1).jpeg" class="d-block w-100" alt="Slide 1">
+        <div class="carousel-caption d-none d-md-block">
+          <h5>Welcome to XYZ College</h5>
+          <p>Empowering Future Through Digital Education</p>
+        </div>
+      </div>
+      <div class="carousel-item">
+        <img src="./img/images (2).jpeg" class="d-block w-100" alt="Slide 2">
+        <div class="carousel-caption d-none d-md-block">
+          <h5>Modern Smart Classrooms</h5>
+          <p>Equipped with Technology for Smarter Learning</p>
+        </div>
+      </div>
+    </div>
+    <button class="carousel-control-prev" type="button" data-bs-target="#collegeBanner" data-bs-slide="prev">
+      <span class="carousel-control-prev-icon"></span>
+    </button>
+    <button class="carousel-control-next" type="button" data-bs-target="#collegeBanner" data-bs-slide="next">
+      <span class="carousel-control-next-icon"></span>
+    </button>
+  </div>
+
+ <!-- End Banner Section -->
+
+
+<!-- Start SECTION : Notice Board -->
+
+
+<section class="container py-5" id="notice-board">
+  <h2 class="text-center text-primary fw-bold mb-5">Latest College Notices</h2>
+  <div class="row g-4">
+    
+    <!-- Notice Card 1 (With Image) -->
+
+    <div class="col-md-4">
+      <div class="card h-100 shadow-sm border-0">
+        <img src="./img/images (6).jpeg" class="card-img-top" alt="Notice Image">
+        <div class="card-body">
+          <h5 class="card-title text-primary">📢 Admission Schedule 2025</h5>
+          <p class="card-text">The online admission form for all departments will open from September 1st. Please read the eligibility criteria carefully before applying.</p>
+        </div>
+        <div class="card-footer bg-white border-0 d-flex justify-content-between align-items-center">
+          <small class="text-muted">Published: August 5, 2025</small>
+          <a href="#" class="btn btn-sm btn-outline-primary">Read More</a>
+        </div>
+      </div>
+    </div>
+
+    <!-- Notice Card 2 (Without Image) -->
+
+    <div class="col-md-4">
+      <div class="card h-100 shadow-sm border-0">
+        <img src="./img/images (4).jpeg" class="card-img-top" alt="Notice Image">
+        <div class="card-body">
+          <h5 class="card-title text-primary">🎓 Semester Final Exam</h5>
+          <p class="card-text">Semester Final Exam will begin from October 10th. Admit cards will be available online from October 1st.</p>
+        </div>
+        <div class="card-footer bg-white border-0 d-flex justify-content-between align-items-center">
+          <small class="text-muted">Published: August 3, 2025</small>
+          <a href="#" class="btn btn-sm btn-outline-primary">Read More</a>
+        </div>
+      </div>
+    </div>
+
+    <!-- Notice Card 3 (With Image) -->
+
+    <div class="col-md-4">
+      <div class="card h-100 shadow-sm border-0">
+        <img src="./img/download (2).jpeg" class="card-img-top" alt="Holiday Image">
+        <div class="card-body">
+          <h5 class="card-title text-primary">📅 Holiday Announcement</h5>
+          <p class="card-text">The college will remain closed from August 15th to August 17th on the occasion of Independence Day celebrations.</p>
+        </div>
+        <div class="card-footer bg-white border-0 d-flex justify-content-between align-items-center">
+          <small class="text-muted">Published: August 1, 2025</small>
+          <a href="#" class="btn btn-sm btn-outline-primary">Read More</a>
+        </div>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<!-- End: Notice Board -->
+
+<!-- ‍Start =======================
+[SECTION: Academic Calendar Timeline]
+======================= -->
+
+<section id="academic-calendar" class="py-5">
+  <div class="container" data-aos="fade-up">
+    <div class="text-center mb-5">
+      <h2 class="fw-bold">Academic Calendar</h2>
+      <p class="text-muted">Keep track of all important events and deadlines</p>
+    </div>
+
+    <div class="timeline">
+
+      <!-- Event 1 -->
+
+        <div class="timeline-item" data-aos="fade-left">
+        <div class="timeline-date">Jan 15, 2025</div>
+        <div class="timeline-content shadow-sm">
+          <h5 class="fw-bold">Spring Semester Begins</h5>
+          <p>First day of classes for all students. Orientation for new students will also be held.</p>
+        </div>
+      </div>
+
+      <!-- Event 2 -->
+
+        <div class="timeline-item" data-aos="fade-left">
+        <div class="timeline-date">Feb 10, 2025</div>
+        <div class="timeline-content shadow-sm">
+          <h5 class="fw-bold">Sports Day</h5>
+          <p>Annual sports day with various competitions and activities for all classes.</p>
+        </div>
+      </div>
+
+      <!-- Event 3 -->
+
+        <div class="timeline-item" data-aos="fade-left">
+        <div class="timeline-date">Apr 5, 2025</div>
+        <div class="timeline-content shadow-sm">
+          <h5 class="fw-bold">Midterm Exams</h5>
+          <p>Midterm examination week for all academic programs.</p>
+        </div>
+      </div>
+
+      <!-- Event 4 -->
+
+      <!--<div class="timeline-item">-->
+        <div class="timeline-item" data-aos="fade-left">
+        <div class="timeline-date">Jun 20, 2025</div>
+        <div class="timeline-content shadow-sm">
+          <h5 class="fw-bold">Cultural Festival</h5>
+          <p>Showcase of student talents in music, dance, drama, and art exhibitions.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ‍End : Academic Calendar Timeline] ======================= -->
+
+
+<!--Start: Photo & Video Gallery -->
+
+<section class="container py-5" id="gallery-section">
+  <h2 class="text-center fw-bold mb-5">Campus Gallery</h2>
+
+  <div class="row g-3 gallery-grid">
+
+    <!-- Image item -->
+    
+    <div class="col-sm-6 col-md-4 col-lg-3">
+      <div class="gallery-item">
+        <img src="./img/download.jpeg" alt="Campus Image 1" loading="lazy" />
+      </div>
+    </div>
+    
+    <!-- Image item -->
+    
+    <div class="col-sm-6 col-md-4 col-lg-3">
+      <div class="gallery-item">
+        <img src="./img/images.jpeg" alt="Campus Image 2" loading="lazy" />
+      </div>
+    </div>
+    
+    <!-- Video item -->
+    
+    <div class="col-sm-6 col-md-4 col-lg-3">
+      <div class="gallery-item video-item" data-video="https://www.youtube.com/embed/ScMzIvxBSi4">
+        <img src="./img/images (4).jpeg" alt="Campus Video 1" loading="lazy" />
+        <div class="play-button">&#9658;</div>
+      </div>
+    </div>
+    
+    <!-- Image item -->
+    
+    <div class="col-sm-6 col-md-4 col-lg-3">
+      <div class="gallery-item">
+        <img src="./img/images (6).jpeg" alt="Campus Image 3" loading="lazy" />
+      </div>
+    </div>
+  </div>
+
+  <!-- Lightbox -->
+  
+  <div id="lightbox" class="lightbox" style="display:none;">
+    <span class="close">&times;</span>
+    <div class="lightbox-content"></div>
+  </div>
+</section>
+
+<!--End: Photo & Video Gallery -->
+
+
+
+<!-- Section 6: About the College -->
+
+<section class="container py-5" data-aos="fade-up">
+  <div class="row align-items-center">
+    <div class="col-md-6 mb-4 mb-md-0">
+      <img src="./img/images (3).jpeg" alt="College Image" class="img-fluid rounded shadow">
+    </div>
+    <div class="col-md-6">
+      <h2 class="text-primary fw-bold mb-3">About XYZ College</h2>
+      <p class="lead text-muted">
+        XYZ College is a leading educational institution dedicated to providing quality education in science, arts, and commerce. 
+        Our mission is to empower students with modern knowledge, digital learning, and a strong moral foundation.
+      </p>
+      <ul class="list-unstyled mt-3">
+        <li>✅ Smart Classrooms & Digital Library</li>
+        <li>✅ Experienced Faculty and Mentors</li>
+        <li>✅ Modern Lab Facilities</li>
+        <li>✅ School Bus, Hostel, and Canteen Services</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+
+<!-- ‍Start: Academic Calendar / Important Dates -->
+
+<section class="container py-5">
+  <h2 class="text-center fw-bold mb-5">📅 Academic Calendar</h2>
+  <div class="row g-4">
+
+    <!-- Calendar Item -->
+
+    <div class="col-md-4">
+      <div class="bg-white shadow rounded p-4 h-100 calendar-card">
+        <h5 class="fw-bold text-primary">Semester Start</h5>
+        <p class="text-muted mb-1">📍 Date: 10th September 2025</p>
+        <p>The academic year officially begins. All students must attend orientation on the first day.</p>
+      </div>
+    </div>
+
+    <!-- Calendar Item -->
+
+    <div class="col-md-4">
+      <div class="bg-white shadow rounded p-4 h-100 calendar-card">
+        <h5 class="fw-bold text-success">Mid-Term Exams</h5>
+        <p class="text-muted mb-1">📍 Date: 15th November 2025</p>
+        <p>Mid-term examinations will be held across all classes. Prepare your study schedules accordingly.</p>
+      </div>
+    </div>
+
+    <!-- Calendar Item -->
+
+    <div class="col-md-4">
+      <div class="bg-white shadow rounded p-4 h-100 calendar-card">
+        <h5 class="fw-bold text-danger">Winter Break</h5>
+        <p class="text-muted mb-1">📍 Date: 20th December 2025 - 5th January 2026</p>
+        <p>Enjoy your winter holidays! College offices will remain closed during this period.</p>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<!-- ‍End : Academic Calendar / Important Dates -->
+
+
+
+<!--Start: Class Attendance Progress --> 
+
+
+<section class="container py-5">
+  <h2 class="text-center fw-bold mb-5">Class Attendance Overview</h2>
+  <div class="row g-4">
+
+    <!-- Class 1 -->
+
+    <div class="col-md-4">
+      <div class="p-4 bg-white shadow rounded text-center">
+        <h4 class="mb-4">Class 1</h4>
+        <div class="d-flex justify-content-around">
+          <div class="progress-circle-wrap">
+            <div class="progress-circle total">
+              <span>40</span>
+            </div>
+            <p class="mt-2">Total Students</p>
+          </div>
+          <div class="progress-circle-wrap">
+            <div class="progress-circle present class1">
+              <span>28</span>
+            </div>
+            <p class="mt-2">Present Today</p>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Class 2 -->
+
+    <div class="col-md-4">
+      <div class="p-4 bg-white shadow rounded text-center">
+        <h4 class="mb-4">Class 2</h4>
+        <div class="d-flex justify-content-around">
+          <div class="progress-circle-wrap">
+            <div class="progress-circle total">
+              <span>35</span>
+            </div>
+            <p class="mt-2">Total Students</p>
+          </div>
+          <div class="progress-circle-wrap">
+            <div class="progress-circle present class2">
+              <span>31</span>
+            </div>
+            <p class="mt-2">Present Today</p>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Class 3 -->
+
+    <div class="col-md-4">
+      <div class="p-4 bg-white shadow rounded text-center">
+        <h4 class="mb-4">Class 3</h4>
+        <div class="d-flex justify-content-around">
+          <div class="progress-circle-wrap">
+            <div class="progress-circle total">
+              <span>50</span>
+            </div>
+            <p class="mt-2">Total Students</p>
+          </div>
+          <div class="progress-circle-wrap">
+            <div class="progress-circle present class3">
+              <span>46</span>
+            </div>
+            <p class="mt-2">Present Today</p>
+          </div>
+        </div>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<!-- End : Class Attendance Progress --> 
+
+
+
+
+<!--Start: Class-wise Student Result Summary -->
+
+<section class="container py-5 text-center" id="section-8">
+  <h2 class="fw-bold mb-4 text-success">Class-wise Result Overview</h2>
+
+  <!-- Total Summary -->
+
+  <div class="row mb-5">
+    <div class="col-md-4">
+      <div class="summary-box bg-light p-4 rounded shadow">
+        <h4>Total Students</h4>
+        <h2 class="text-primary fw-bold">300</h2>
+      </div>
+    </div>
+    <div class="col-md-4">
+      <div class="summary-box bg-light p-4 rounded shadow">
+        <h4>Successful Students</h4>
+        <h2 class="text-success fw-bold">240</h2>
+      </div>
+    </div>
+    <div class="col-md-4">
+      <div class="summary-box bg-light p-4 rounded shadow">
+        <h4>Unsuccessful Students</h4>
+        <h2 class="text-danger fw-bold">60</h2>
+      </div>
+    </div>
+  </div>
+
+  <!-- Class-wise Cards Row (3 per row) -->
+
+  <div class="row text-center">
+    
+    <!-- Class 6 -->
+    
+    <div class="col-md-4 mb-4">
+      <div class="result-box bg-white p-4 rounded shadow">
+        <h5 class="mb-3">Class 6</h5>
+        <div class="circle-wrapper d-flex justify-content-around">
+          
+          <!-- Total -->
+          
+          <div class="circle">
+            <svg viewBox="0 0 36 36" class="circular-chart blue">
+              <path class="circle-bg" d="M18 2.0845
+                a 15.9155 15.9155 0 0 1 0 31.831
+                a 15.9155 15.9155 0 0 1 0 -31.831"/>
+              <path class="circle-progress animated-circle" data-value="100"
+                d="M18 2.0845
+                a 15.9155 15.9155 0 0 1 0 31.831
+                a 15.9155 15.9155 0 0 1 0 -31.831"/>
+            </svg>
+            <p>Total: 100</p>
+          </div>
+
+          <!-- Passed -->
+
+          <div class="circle">
+            <svg viewBox="0 0 36 36" class="circular-chart green">
+              <path class="circle-bg" d="M18 2.0845
+                a 15.9155 15.9155 0 0 1 0 31.831
+                a 15.9155 15.9155 0 0 1 0 -31.831"/>
+              <path class="circle-progress animated-circle" data-value="80"
+                d="M18 2.0845
+                a 15.9155 15.9155 0 0 1 0 31.831
+                a 15.9155 15.9155 0 0 1 0 -31.831"/>
+            </svg>
+            <p>Passed: 80</p>
+          </div>
+          <!-- Failed -->
+          <div class="circle">
+            <svg viewBox="0 0 36 36" class="circular-chart red">
+              <path class="circle-bg" d="M18 2.0845
+                a 15.9155 15.9155 0 0 1 0 31.831
+                a 15.9155 15.9155 0 0 1 0 -31.831"/>
+              <path class="circle-progress animated-circle" data-value="20"
+                d="M18 2.0845
+                a 15.9155 15.9155 0 0 1 0 31.831
+                a 15.9155 15.9155 0 0 1 0 -31.831"/>
+            </svg>
+            <p>Failed: 20</p>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Class 7 -->
+
+    <div class="col-md-4 mb-4">
+      <div class="result-box bg-white p-4 rounded shadow">
+        <h5 class="mb-3">Class 7</h5>
+        <div class="circle-wrapper d-flex justify-content-around">
+          <div class="circle">
+            <svg viewBox="0 0 36 36" class="circular-chart blue">
+              <path class="circle-bg" d="M18 2.0845
+                a 15.9155 15.9155 0 0 1 0 31.831
+                a 15.9155 15.9155 0 0 1 0 -31.831"/>
+              <path class="circle-progress animated-circle" data-value="120"
+                d="M18 2.0845
+                a 15.9155 15.9155 0 0 1 0 31.831
+                a 15.9155 15.9155 0 0 1 0 -31.831"/>
+            </svg>
+            <p>Total: 120</p>
+          </div>
+          <div class="circle">
+            <svg viewBox="0 0 36 36" class="circular-chart green">
+              <path class="circle-bg" d="M18 2.0845
+                a 15.9155 15.9155 0 0 1 0 31.831
+                a 15.9155 15.9155 0 0 1 0 -31.831"/>
+              <path class="circle-progress animated-circle" data-value="90"
+                d="M18 2.0845
+                a 15.9155 15.9155 0 0 1 0 31.831
+                a 15.9155 15.9155 0 0 1 0 -31.831"/>
+            </svg>
+            <p>Passed: 90</p>
+          </div>
+          <div class="circle">
+            <svg viewBox="0 0 36 36" class="circular-chart red">
+              <path class="circle-bg" d="M18 2.0845
+                a 15.9155 15.9155 0 0 1 0 31.831
+                a 15.9155 15.9155 0 0 1 0 -31.831"/>
+              <path class="circle-progress animated-circle" data-value="30"
+                d="M18 2.0845
+                a 15.9155 15.9155 0 0 1 0 31.831
+                a 15.9155 15.9155 0 0 1 0 -31.831"/>
+            </svg>
+            <p>Failed: 30</p>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Class 8 -->
+
+    <div class="col-md-4 mb-4">
+      <div class="result-box bg-white p-4 rounded shadow">
+        <h5 class="mb-3">Class 8</h5>
+        <div class="circle-wrapper d-flex justify-content-around">
+          <div class="circle">
+            <svg viewBox="0 0 36 36" class="circular-chart blue">
+              <path class="circle-bg" d="M18 2.0845
+                a 15.9155 15.9155 0 0 1 0 31.831
+                a 15.9155 15.9155 0 0 1 0 -31.831"/>
+              <path class="circle-progress animated-circle" data-value="80"
+                d="M18 2.0845
+                a 15.9155 15.9155 0 0 1 0 31.831
+                a 15.9155 15.9155 0 0 1 0 -31.831"/>
+            </svg>
+            <p>Total: 80</p>
+          </div>
+          <div class="circle">
+            <svg viewBox="0 0 36 36" class="circular-chart green">
+              <path class="circle-bg" d="M18 2.0845
+                a 15.9155 15.9155 0 0 1 0 31.831
+                a 15.9155 15.9155 0 0 1 0 -31.831"/>
+              <path class="circle-progress animated-circle" data-value="60"
+                d="M18 2.0845
+                a 15.9155 15.9155 0 0 1 0 31.831
+                a 15.9155 15.9155 0 0 1 0 -31.831"/>
+            </svg>
+            <p>Passed: 60</p>
+          </div>
+          <div class="circle">
+            <svg viewBox="0 0 36 36" class="circular-chart red">
+              <path class="circle-bg" d="M18 2.0845
+                a 15.9155 15.9155 0 0 1 0 31.831
+                a 15.9155 15.9155 0 0 1 0 -31.831"/>
+              <path class="circle-progress animated-circle" data-value="20"
+                d="M18 2.0845
+                a 15.9155 15.9155 0 0 1 0 31.831
+                a 15.9155 15.9155 0 0 1 0 -31.831"/>
+            </svg>
+            <p>Failed: 20</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- End : Class-wise Student Result Summary -->
+
+
+
+<!-- START : MARKSHEET -->
+
+
+<section>
+  <div class="container my-4">
+    <h2 class="text-center mb-4">Search Student Marksheet</h2>
+
+    <form id="searchForm" class="row g-3 p-3 border rounded bg-light shadow-sm">
+      <div class="col-md-6">
+        <label for="name" class="form-label">Student Name</label>
+        <input type="text" class="form-control" id="name" name="name" placeholder="Enter name" />
+      </div>
+      <div class="col-md-6">
+        <label for="roll" class="form-label">Roll Number</label>
+        <input type="text" class="form-control" id="roll" name="roll" placeholder="Enter roll number" />
+      </div>
+      <div class="col-md-6">
+        <label for="class" class="form-label">Class</label>
+        <select class="form-select" id="class" name="class">
+          <option value="">Select class</option>
+          <option value="1">Class 1</option>
+          <option value="2">Class 2</option>
+          <option value="3">Class 3</option>
+        </select>
+      </div>
+      <div class="col-md-6">
+        <label for="section" class="form-label">Section</label>
+        <select class="form-select" id="section" name="section">
+          <option value="">Select section</option>
+          <option value="A">A</option>
+          <option value="B">B</option>
+        </select>
+      </div>
+      <div class="col-12 text-center">
+        <button type="submit" class="btn btn-primary px-4">Search</button>
+      </div>
+    </form>
+
+    <div id="marksheet" class="mt-5 p-4 border rounded shadow-sm bg-white">
+
+      <!-- College Name and Logo -->
+
+      <div class="text-center mb-3">
+        <h2 id="collegeName" class="fw-bold">Your College Name</h2>
+        <img src="college-logo.png" alt="College Logo" class="my-2" style="max-height:80px;">
+      </div>
+
+      <!-- Exam Name -->
+
+      <h4 id="examName" class="text-center text-primary mb-4 fw-semibold">
+        Annual Examination - 2025
+      </h4>
+
+      <!-- Student Name -->
+
+      <p><strong>Name:</strong> <span id="msName"></span></p>
+
+      <!-- Class / Section / Roll Row -->
+
+      <div class="row text-center fw-semibold mb-3">
+        <div class="col-md-4">Class: <span id="msClass"></span></div>
+        <div class="col-md-4">Section: <span id="msSection"></span></div>
+        <div class="col-md-4">Roll No: <span id="msRoll"></span></div>
+      </div>
+
+      <!-- Table -->
+
+      <div class="table-responsive">
+        <table class="table table-bordered table-striped align-middle text-center">
+          <thead class="table-dark">
+            <tr>
+              <th>Subject</th>
+              <th>Full Marks</th>
+              <th>Marks Obtained</th>
+              <th>Grade Obtained</th>
+            </tr>
+          </thead>
+          <tbody id="marksBody"></tbody>
+          <tfoot class="table-light fw-bold">
+            <tr>
+              <td>Total</td>
+              <td id="totalFullMarks"></td>
+              <td id="totalMarks"></td>
+              <td id="finalGrade"></td>
+            </tr>
+          </tfoot>
+        </table>
+      </div>
+
+      <!-- Signature Row -->
+
+      <div class="row mt-5 text-center">
+        <div class="col-md-6">
+          <p>_______________________</p>
+          <p>Parent's Signature</p>
+        </div>
+        <div class="col-md-6">
+          <p>_______________________</p>
+          <p>Class Teacher's Signature</p>
+        </div>
+      </div>
+
+      <!-- Download Button -->
+
+      <div class="text-center mt-4">
+        <button id="downloadPdf" class="btn btn-success px-4">Download PDF</button>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+
+<!-- END MARKSHEET -->
+
+
+<!-- Start ================== [ACADEMIC SECTION] Courses & Programs (Place this where you'd like the Academic section on the page)-->
+
+
+<section id="academics" class="py-5">
+  <div class="container" data-aos="fade-up">
+    <div class="text-center mb-4">
+      <h2 class="fw-bold">Programs & Courses</h2>
+      <p class="text-muted">Explore our programs — durations, eligibility, fees and downloadable syllabi.</p>
+    </div>
+
+    <!-- Filter pills -->
+
+    <div class="d-flex justify-content-center mb-4 flex-wrap gap-2">
+      <button class="btn btn-outline-primary btn-sm filter-btn active" data-filter="all">All</button>
+      <button class="btn btn-outline-primary btn-sm filter-btn" data-filter="science">Science</button>
+      <button class="btn btn-outline-primary btn-sm filter-btn" data-filter="commerce">Commerce</button>
+      <button class="btn btn-outline-primary btn-sm filter-btn" data-filter="arts">Arts</button>
+      <button class="btn btn-outline-primary btn-sm filter-btn" data-filter="vocational">Vocational</button>
+    </div>
+
+    <!-- Courses grid -->
+
+    <div class="row g-4" id="courses-grid">
+      <!-- Course Card (repeat / populate dynamically later) -->
+      <div class="col-md-4 course-card" data-category="science">
+        <div class="card h-100 shadow-sm border-0">
+
+          <!-- optional image -->
+
+          <img src="./img/download (2).jpeg" class="card-img-top" alt="Physics">
+          <div class="card-body d-flex flex-column">
+            <h5 class="card-title">HSC – Science</h5>
+            <p class="text-muted small mb-2">Duration: 2 years • Shift: Day</p>
+            <p class="card-text mb-3">Prepare for engineering and medical pathways with strong lab-based instruction and modern labs.</p>
+
+            <ul class="list-unstyled mb-3 small">
+              <li><strong>Eligibility:</strong> SSC pass (GPA &gt;= 3.0)</li>
+              <li><strong>Monthly Fee:</strong> BDT 1,200</li>
+            </ul>
+
+            <div class="mt-auto d-flex gap-2">
+              <a href="#" class="btn btn-outline-primary btn-sm">View Syllabus (PDF)</a>
+              <a href="#admission-form" class="btn btn-primary btn-sm ms-auto">Apply Now</a>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Course Card 2 -->
+
+      <div class="col-md-4 course-card" data-category="commerce">
+        <div class="card h-100 shadow-sm border-0">
+          <img src="./img/download (3).jpeg" class="card-img-top" alt="Commerce">
+          <div class="card-body d-flex flex-column">
+            <h5 class="card-title">HSC – Commerce</h5>
+            <p class="text-muted small mb-2">Duration: 2 years • Shift: Day</p>
+            <p class="card-text mb-3">Accounting, Finance and Business studies with practical workshop sessions and project work.</p>
+
+            <ul class="list-unstyled mb-3 small">
+              <li><strong>Eligibility:</strong> SSC pass (GPA &gt;= 2.5)</li>
+              <li><strong>Monthly Fee:</strong> BDT 1,000</li>
+            </ul>
+
+            <div class="mt-auto d-flex gap-2">
+              <a href="#" class="btn btn-outline-primary btn-sm">View Syllabus (PDF)</a>
+              <a href="#admission-form" class="btn btn-primary btn-sm ms-auto">Apply Now</a>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Course Card 3 -->
+
+      <div class="col-md-4 course-card" data-category="arts">
+        <div class="card h-100 shadow-sm border-0">
+          <img src="./img/download.jpeg" class="card-img-top" alt="Arts">
+          <div class="card-body d-flex flex-column">
+            <h5 class="card-title">HSC – Arts</h5>
+            <p class="text-muted small mb-2">Duration: 2 years • Shift: Day</p>
+            <p class="card-text mb-3">Strong focus on languages, social studies, and humanities with debate & research clubs.</p>
+
+            <ul class="list-unstyled mb-3 small">
+              <li><strong>Eligibility:</strong> SSC pass (GPA &gt;= 2.0)</li>
+              <li><strong>Monthly Fee:</strong> BDT 900</li>
+            </ul>
+
+            <div class="mt-auto d-flex gap-2">
+              <a href="#" class="btn btn-outline-primary btn-sm">View Syllabus (PDF)</a>
+              <a href="#admission-form" class="btn btn-primary btn-sm ms-auto">Apply Now</a>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Add more cards below as needed -->
+
+    </div>
+  </div>
+</section>
+
+
+<!-- End ====[ACADEMIC SECTION] Courses & Programs (Place this where you'd like the Academic section on the page)-->
+
+
+<!-- Start : College Function Highlights -->
+
+
+<section class="container my-5" id="college-functions">
+  <h2 class="text-center fw-bold text-primary mb-5" data-aos="fade-up">College Function Highlights</h2>
+  <div class="row g-5 align-items-center">
+    
+    <!-- Media Column -->
+
+    <div class="col-md-6" data-aos="fade-right">
+      <div class="media-box position-relative shadow rounded overflow-hidden">
+        <img src="./img/images.jpeg" alt="Annual Function" class="img-fluid w-100" style="height: 300px; object-fit: cover;">
+        <div class="media-overlay position-absolute top-0 start-0 w-100 h-100 d-flex flex-column justify-content-between p-3 text-white bg-dark bg-opacity-50">
+          <h4 class="mb-0">Annual Function 2025</h4>
+          <a href="full-function-view.html" target="_blank" class="btn btn-light align-self-end mt-2">Full View</a>
+        </div>
+      </div>
+    </div>
+
+    <!-- Description Column -->
+
+    <div class="col-md-6" data-aos="fade-left">
+      <div class="function-description p-4 shadow rounded bg-light">
+        <p class="mb-0">
+          Our Annual Function 2025 was filled with colorful performances, student awards, and special guest speeches. It was a day to remember, highlighting the talents and achievements of our beloved students. Explore the full event to relive the moments.
+        </p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- End : College Function Highlights -->
+
+
+
+<!--Start : Online Admission Form Section -->
+
+
+<section class="py-5 bg-light" id="admission-form">
+  <div class="container">
+    <h2 class="text-center text-primary fw-bold mb-4">Online Admission Form</h2>
+    <div class="card shadow-lg p-4">
+      <form>
+        
+        <!-- Student Info -->
+
+        <h4 class="mb-3 text-success">Student Information</h4>
+        <div class="row g-3">
+          <div class="col-md-6">
+            <label class="form-label">Full Name</label>
+            <input type="text" class="form-control" placeholder="John Doe" required>
+          </div>
+          <div class="col-md-6">
+            <label class="form-label">Class</label>
+            <select class="form-select" required>
+              <option value="">Select Class</option>
+              <option>Class 6</option>
+              <option>Class 7</option>
+              <option>Class 8</option>
+              <option>Class 9</option>
+              <option>Class 10</option>
+            </select>
+          </div>
+          <div class="col-md-6">
+            <label class="form-label">Date of Birth</label>
+            <input type="date" class="form-control" required>
+          </div>
+          <div class="col-md-6">
+            <label class="form-label">Student Email</label>
+            <input type="email" class="form-control" placeholder="example@email.com" required>
+          </div>
+          <div class="col-md-6">
+            <label class="form-label">Phone Number</label>
+            <input type="tel" class="form-control" placeholder="01XXXXXXXXX" required>
+          </div>
+          <div class="col-md-6">
+            <label class="form-label">Address</label>
+            <input type="text" class="form-control" placeholder="Village, Thana, District" required>
+          </div>
+        </div>
+
+        <hr class="my-4">
+
+        <!-- Guardian Info -->
+
+        <h4 class="mb-3 text-success">Guardian Information</h4>
+        <div class="row g-3">
+          <div class="col-md-6">
+            <label class="form-label">Father's Name</label>
+            <input type="text" class="form-control" required>
+          </div>
+          <div class="col-md-6">
+            <label class="form-label">Mother's Name</label>
+            <input type="text" class="form-control" required>
+          </div>
+          <div class="col-md-6">
+            <label class="form-label">Guardian Phone Number</label>
+            <input type="tel" class="form-control" required>
+          </div>
+          <div class="col-md-6">
+            <label class="form-label">Local Guardian's Name</label>
+            <input type="text" class="form-control">
+          </div>
+          <div class="col-md-6">
+            <label class="form-label">Local Guardian's Phone</label>
+            <input type="tel" class="form-control">
+          </div>
+        </div>
+
+        <hr class="my-4">
+
+        <!-- Payment Info -->
+
+        <h4 class="mb-3 text-success">Online Payment</h4>
+        <div class="row g-3">
+          <div class="col-md-6">
+            <label class="form-label">Payment Method</label>
+            <select class="form-select" required>
+              <option value="">Select Payment Method</option>
+              <option>bKash</option>
+              <option>Nagad</option>
+              <option>Rocket</option>
+              <option>Card</option>
+            </select>
+          </div>
+          <div class="col-md-6">
+            <label class="form-label">Transaction ID</label>
+            <input type="text" class="form-control" placeholder="12345678" required>
+          </div>
+        </div>
+
+        <hr class="my-4">
+
+        <!-- Buttons -->
+
+        <div class="d-flex flex-wrap gap-3 justify-content-center">
+          <button type="submit" class="btn btn-primary px-4 py-2">Submit Form</button>
+          <button type="button" class="btn btn-success px-4 py-2">Download PDF</button>
+        </div>
+      </form>
+    </div>
+  </div>
+</section>
+
+<!--End : Online Admission Form Section -->
+
+
+  <!-- Start Dashboard Section -->
+
+  <section class="container py-5" data-aos="fade-up">
+    <h2 class="text-center mb-4 text-primary fw-bold">College Members</h2>
+
+    <div class="row g-4">
+      <!-- HOD Card -->
+      <div class="col-md-3">
+        <div class="card dashboard-card text-center p-3">
+          <div class="card-icon mb-2">👨‍💼</div>
+          <h5 class="card-title">Head of Department</h5>
+          <div class="card-buttons mt-3">
+            <a href="#" class="btn btn-sm btn-primary">View All</a>
+            <a href="#" class="btn btn-sm btn-outline-primary">Add New</a>
+          </div>
+        </div>
+      </div>
+
+      <!-- Teachers Card -->
+
+      <div class="col-md-3">
+        <div class="card dashboard-card text-center p-3">
+          <div class="card-icon mb-2">👩‍🏫</div>
+          <h5 class="card-title">Teachers</h5>
+          <div class="card-buttons mt-3">
+            <a href="#" class="btn btn-sm btn-primary">View All</a>
+            <a href="#" class="btn btn-sm btn-outline-primary">Add New</a>
+          </div>
+        </div>
+      </div>
+
+      <!-- Students Card -->
+
+      <div class="col-md-3">
+        <div class="card dashboard-card text-center p-3">
+          <div class="card-icon mb-2">👨‍🎓</div>
+          <h5 class="card-title">Students</h5>
+          <div class="card-buttons mt-3">
+            <a href="#" class="btn btn-sm btn-primary">View All</a>
+            <a href="#" class="btn btn-sm btn-outline-primary">Add New</a>
+          </div>
+        </div>
+      </div>
+
+      <!-- Staff Card -->
+
+      <div class="col-md-3">
+        <div class="card dashboard-card text-center p-3">
+          <div class="card-icon mb-2">🧑‍🔧</div>
+          <h5 class="card-title">Staff</h5>
+          <div class="card-buttons mt-3">
+            <a href="#" class="btn btn-sm btn-primary">View All</a>
+            <a href="#" class="btn btn-sm btn-outline-primary">Add New</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- End Dashboard Section -->
+
+
+  <!-- Start : School Bus Information -->
+
+<section class="container py-5" data-aos="fade-up">
+  <h2 class="text-center mb-4 text-success fw-bold">School Bus Information</h2>
+
+  <div class="table-responsive">
+    <table class="table table-bordered table-striped text-center">
+      <thead class="table-success">
+        <tr>
+          <th>Bus Number</th>
+          <th>Driver Name</th>
+          <th>Route</th>
+          <th>Arrival Time</th>
+          <th>Departure Time</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td>Bus-01</td>
+          <td>Mr. Rahim</td>
+          <td>Mirpur - College</td>
+          <td>7:30 AM</td>
+          <td>2:30 PM</td>
+        </tr>
+        <tr>
+          <td>Bus-02</td>
+          <td>Mr. Karim</td>
+          <td>Uttara - College</td>
+          <td>7:45 AM</td>
+          <td>2:45 PM</td>
+        </tr>
+
+        <!-- You can add more rows later -->
+
+      </tbody>
+    </table>
+  </div>
+</section>
+
+
+<!-- End: School Bus Information -->
+
+
+
+<!-- ===Start CONTACT SECTION  ======= -->
+
+<section id="contact" class="py-5 bg-light">
+  <div class="container" data-aos="fade-up">
+    <div class="text-center mb-4">
+      <h2 class="fw-bold">Contact Us</h2>
+      <p class="text-muted">We’d love to hear from you! Reach out using the form or visit us directly.</p>
+    </div>
+
+    <div class="row g-4">
+
+      <!-- Contact Info -->
+
+      <div class="col-lg-4">
+        <div class="card shadow-sm border-0 h-100">
+          <div class="card-body">
+            <h5 class="fw-bold mb-3">Get in Touch</h5>
+            <p><i class="bi bi-geo-alt-fill text-primary me-2"></i> 123 College Road, Dhaka, Bangladesh</p>
+            <p><i class="bi bi-telephone-fill text-primary me-2"></i> +880 123 456 789</p>
+            <p><i class="bi bi-envelope-fill text-primary me-2"></i> info@yourcollege.com</p>
+            <p><i class="bi bi-clock-fill text-primary me-2"></i> Mon–Sat: 8:00 AM – 5:00 PM</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- Contact Form -->
+
+      <div class="col-lg-8">
+        <div class="card shadow-sm border-0">
+          <div class="card-body">
+            <form id="contact-form">
+              <div class="row g-3">
+                <div class="col-md-6">
+                  <input type="text" class="form-control" placeholder="Your Name" required>
+                </div>
+                <div class="col-md-6">
+                  <input type="email" class="form-control" placeholder="Your Email" required>
+                </div>
+                <div class="col-md-12">
+                  <input type="text" class="form-control" placeholder="Subject" required>
+                </div>
+                <div class="col-md-12">
+                  <textarea class="form-control" rows="5" placeholder="Your Message" required></textarea>
+                </div>
+                <div class="col-md-12 text-end">
+                  <button type="submit" class="btn btn-primary px-4">Send Message</button>
+                </div>
+              </div>
+            </form>
+          </div>
+        </div>
+      </div>
+
+      <!-- Map -->
+
+      <div class="col-12">
+        <div class="map-container shadow-sm">
+          <iframe
+            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3650.1721552263!2d90.42110437503967!3d23.8110586786376!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3755c712b4b38a01%3A0x8e4e1f2d8f0a1b5d!2sDhaka%20College!5e0!3m2!1sen!2sbd!4v1694777851886!5m2!1sen!2sbd"
+            width="100%" height="350" style="border:0;" allowfullscreen="" loading="lazy">
+          </iframe>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- =======================
+[ End CONTACT SECTION]
+======================= -->
+
+
+
+
+<!-- Start: Footer -->
+
+<footer class="footer bg-dark text-white pt-5 pb-3" data-aos="fade-up">
+  <div class="container">
+    <div class="row">
+
+      <!-- Contact Info -->
+
+      <div class="col-md-4 mb-4">
+        <h5 class="fw-bold text-warning">📍 Contact Us</h5>
+        <p>XYZ College, Mirpur-1, Dhaka, Bangladesh</p>
+        <p>Phone: +880 1234-567890</p>
+        <p>Email: info@xyzcollege.edu</p>
+      </div>
+
+      <!-- Quick Links -->
+
+      <div class="col-md-4 mb-4">
+        <h5 class="fw-bold text-warning">🔗 Quick Links</h5>
+        <ul class="list-unstyled">
+          <li><a href="#" class="footer-link">Home</a></li>
+          <li><a href="#" class="footer-link">Admission</a></li>
+          <li><a href="#" class="footer-link">Results</a></li>
+          <li><a href="#" class="footer-link">Events</a></li>
+        </ul>
+      </div>
+
+      <!-- Social Media -->
+
+      <div class="col-md-4 mb-4">
+        <h5 class="fw-bold text-warning">🌐 Connect with Us</h5>
+        <a href="#" class="social-icon me-2"><img src="images/facebook.png" width="30" alt="Facebook"></a>
+        <a href="#" class="social-icon me-2"><img src="images/whatsapp.png" width="30" alt="WhatsApp"></a>
+        <a href="mailto:info@xyzcollege.edu" class="social-icon"><img src="images/email.png" width="30" alt="Email"></a>
+      </div>
+    </div>
+
+    <hr class="bg-secondary">
+    <div class="d-flex justify-content-center align-items-center flex-wrap text-center">
+      <p class="mb-0 mx-3">&copy; 2025 XYZ College. All rights reserved.</p>
+      <img src="./img/logo/DS-Logo.png" alt="Logo" style="height: 30px; width: auto;" class="mx-3">
+      <span class="mx-3">Developed by <strong>DS</strong>t2bd.com</span>
+      
+    </div>
+      
+    </div>
+    
+  </div>
+</footer>
+
+  <!-- Bootstrap JS + AOS JS -->
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+<script src="https://unpkg.com/aos@2.3.4/dist/aos.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/html2canvas/1.4.1/html2canvas.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.5.1/jspdf.umd.min.js"></script>
+
+
+<script>
+  // Initialize AOS
+  AOS.init();
+
+  // Download pdf
+  document.getElementById("downloadPdf").addEventListener("click", function () {
+  const { jsPDF } = window.jspdf;
+  
+  const marksheet = document.getElementById("marksheet");
+
+  html2canvas(marksheet, { scale: 2 }).then(canvas => {
+    const imgData = canvas.toDataURL("image/png");
+    const pdf = new jsPDF("p", "mm", "a4");
+    
+    // Calculate width and height for A4
+    const pdfWidth = pdf.internal.pageSize.getWidth();
+    const pdfHeight = (canvas.height * pdfWidth) / canvas.width;
+    
+    pdf.addImage(imgData, "PNG", 0, 0, pdfWidth, pdfHeight);
+    pdf.save("marksheet.pdf");
+  });
+});
+
+    // Sample static student data
+  const students = [
+    {
+      name: "John Doe",
+      roll: "12",
+      class: "1",
+      section: "A",
+      marks: [
+        { subject: "Math", obtained: 80, full: 100 },
+        { subject: "Science", obtained: 75, full: 100 },
+        { subject: "English", obtained: 85, full: 100 },
+      ],
+    },
+    {
+      name: "Jane Smith",
+      roll: "23",
+      class: "2",
+      section: "B",
+      marks: [
+        { subject: "Math", obtained: 90, full: 100 },
+        { subject: "Science", obtained: 88, full: 100 },
+        { subject: "English", obtained: 92, full: 100 },
+      ],
+    },
+    // Add more students as needed
+  ];
+
+  const form = document.getElementById("searchForm");
+  const marksheet = document.getElementById("marksheet");
+  const msName = document.getElementById("msName");
+  const msRoll = document.getElementById("msRoll");
+  const msClass = document.getElementById("msClass");
+  const msSection = document.getElementById("msSection");
+  const marksBody = document.getElementById("marksBody");
+  const downloadBtn = document.getElementById("downloadPdf");
+
+  let currentStudent = null;
+
+  form.addEventListener("submit", e => {
+    e.preventDefault();
+
+    const name = form.name.value.trim().toLowerCase();
+    const roll = form.roll.value.trim();
+    const cls = form.class.value;
+    const section = form.section.value;
+
+    // Find matching student(s)
+    const found = students.find(student => {
+      return (
+        (name === "" || student.name.toLowerCase().includes(name)) &&
+        (roll === "" || student.roll === roll) &&
+        (cls === "" || student.class === cls) &&
+        (section === "" || student.section === section)
+      );
+    });
+
+    if (found) {
+      currentStudent = found;
+      showMarksheet(found);
+    } else {
+      alert("No student found with the given details.");
+      marksheet.style.display = "none";
+      currentStudent = null;
+    }
+  });
+
+  function showMarksheet(student) {
+    msName.textContent = student.name;
+    msRoll.textContent = student.roll;
+    msClass.textContent = "Class " + student.class;
+    msSection.textContent = student.section;
+
+    marksBody.innerHTML = "";
+    student.marks.forEach(m => {
+      const tr = document.createElement("tr");
+      tr.innerHTML = `<td>${m.subject}</td><td>${m.obtained}</td><td>${m.full}</td>`;
+      marksBody.appendChild(tr);
+    });
+
+    marksheet.style.display = "block";
+  }
+
+  downloadBtn.addEventListener("click", () => {
+    if (!currentStudent) return alert("Please search for a student first.");
+
+    const { jsPDF } = window.jspdf;
+    const doc = new jsPDF();
+
+    doc.setFontSize(18);
+    doc.text("Marksheet", 14, 20);
+
+    doc.setFontSize(12);
+    doc.text(`Name: ${currentStudent.name}`, 14, 30);
+    doc.text(`Roll No: ${currentStudent.roll}`, 14, 38);
+    doc.text(`Class: Class ${currentStudent.class}`, 14, 46);
+    doc.text(`Section: ${currentStudent.section}`, 14, 54);
+
+    // Table header
+    doc.autoTable({
+      startY: 60,
+      head: [["Subject", "Marks Obtained", "Full Marks"]],
+      body: currentStudent.marks.map(m => [m.subject, m.obtained.toString(), m.full.toString()]),
+    });
+
+    doc.save(`Marksheet_${currentStudent.name.replace(/ /g, "_")}.pdf`);
+  });
+
+
+  // Start : Number Animation
+
+document.addEventListener("DOMContentLoaded", () => {
+  const progressCircles = document.querySelectorAll(".progress-circle");
+
+  progressCircles.forEach(circle => {
+    const span = circle.querySelector("span");
+    if (!span) return;
+
+    const currentValue = parseInt(span.textContent);
+    if (isNaN(currentValue)) return;
+
+    // Find the total value from sibling .total circle inside the same parent container
+    let totalValue = null;
+    const parentFlex = circle.closest(".d-flex");
+    if (parentFlex) {
+      const totalCircleSpan = parentFlex.querySelector(".progress-circle.total span");
+      if (totalCircleSpan) {
+        totalValue = parseInt(totalCircleSpan.textContent);
+      }
+    }
+
+    if (totalValue && totalValue > 0) {
+      // Calculate attendance percentage
+      const percent = Math.round((currentValue / totalValue) * 100);
+
+      // Choose color based on class type
+      let color = "#007bff"; // default blue for total
+      if (circle.classList.contains("present")) {
+        if (circle.classList.contains("class1")) color = "#28a745"; // green
+        else if (circle.classList.contains("class2")) color = "#ffc107"; // yellow
+        else if (circle.classList.contains("class3")) color = "#dc3545"; // red
+        else color = "#28a745"; // fallback green
+      }
+
+      // Update background conic-gradient with dynamic percentage
+      circle.style.background = `conic-gradient(${color} 0% ${percent}%, #e0e0e0 ${percent}% 100%)`;
+
+      // Animate number from 0 to currentValue
+      animateNumber(span, currentValue, 1000);
+    }
+  });
+});
+
+// Number animation function
+
+function animateNumber(element, end, duration) {
+  let start = 0;
+  let range = end - start;
+  let increment = end > start ? 1 : -1;
+  let stepTime = range === 0 ? duration : Math.abs(Math.floor(duration / range));
+  let current = start;
+
+  let timer = setInterval(() => {
+    current += increment;
+    element.textContent = current;
+    if (current === end) {
+      clearInterval(timer);
+    }
+  }, stepTime);
+}
+
+  // End : Number Animation
+
+
+
+    // Start : Circle Progress
+
+
+document.addEventListener("DOMContentLoaded", function () {
+  const circles = document.querySelectorAll(".circle-progress");
+
+  circles.forEach(circle => {
+    let value = parseFloat(circle.getAttribute("data-value"));
+    
+    // Convert actual value into percentage of circle circumference
+    // Assuming "data-value" is already a percentage (0–100):
+    let offset = 100 - value;
+    circle.style.strokeDashoffset = offset;
+  });
+});
+  // End : Circle Progress
+
+
+  // Start : Online Admission Form Section. Smooth scroll if nav links jump to this form
+  
+  document.querySelectorAll('a[href^="#"]').forEach(link => {
+    link.addEventListener('click', function (e) {
+      e.preventDefault();
+      document.querySelector(this.getAttribute('href'))
+              .scrollIntoView({ behavior: 'smooth' });
+    });
+  });
+  
+  //End : Online Admission Form Section. Smooth scroll if nav links jump to this form
+
+
+
+
+// Start Accademy section :Course filter (pure front-end)
+
+  document.addEventListener('DOMContentLoaded', function() {
+    const buttons = document.querySelectorAll('#academics .filter-btn');
+    const cards = document.querySelectorAll('#academics .course-card');
+
+    buttons.forEach(btn => {
+      btn.addEventListener('click', () => {
+        buttons.forEach(b => b.classList.remove('active'));
+        btn.classList.add('active');
+        const filter = btn.dataset.filter;
+        cards.forEach(card => {
+          if (filter === 'all' || card.dataset.category === filter) {
+            card.style.display = '';
+          } else {
+            card.style.display = 'none';
+          }
+        });
+      });
+    });
+  });
+
+// End Accademy section :Course filter (pure front-end)
+
+
+
+// Start CONTACT SECTION STYLES
+
+document.getElementById('contact-form').addEventListener('submit', function(e){
+  e.preventDefault();
+  alert("Thank you! Your message will be sent once backend is connected.");
+});
+
+// End CONTACT SECTION STYLES
+
+
+
+// Start : gallery
+
+document.addEventListener("DOMContentLoaded", () => {
+  const lightbox = document.getElementById('lightbox');
+  const lightboxContent = lightbox.querySelector('.lightbox-content');
+  const closeBtn = lightbox.querySelector('.close');
+
+  // Open lightbox on click
+
+  document.querySelectorAll('.gallery-item').forEach(item => {
+    item.addEventListener('click', () => {
+      if(item.classList.contains('video-item')) {
+        const videoUrl = item.dataset.video;
+        lightboxContent.innerHTML = `<iframe src="${videoUrl}?autoplay=1" frameborder="0" allowfullscreen allow="autoplay"></iframe>`;
+      } else {
+        const imgSrc = item.querySelector('img').src;
+        lightboxContent.innerHTML = `<img src="${imgSrc}" alt="Gallery Image" />`;
+      }
+      lightbox.style.display = 'flex';
+      document.body.style.overflow = 'hidden'; // Disable scrolling while lightbox is open
+    });
+  });
+
+  // Close lightbox
+
+  closeBtn.addEventListener('click', () => {
+    lightbox.style.display = 'none';
+    lightboxContent.innerHTML = '';
+    document.body.style.overflow = 'auto';
+  });
+
+  // Close lightbox on click outside content
+
+  lightbox.addEventListener('click', (e) => {
+    if(e.target === lightbox) {
+      closeBtn.click();
+    }
+  });
+});
+
+// End : gallery
+
+</script>
+
+</body>
+</html>

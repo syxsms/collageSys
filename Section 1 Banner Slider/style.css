@@ -1,0 +1,909 @@
+body {
+  background-color: #f3f8fc;
+  color: #333;
+}
+
+/* Section Titles */
+h2 {
+  color: #0d47a1;
+}
+
+/* Buttons */
+.btn-primary {
+  background: linear-gradient(to right, #00bcd4, #0097a7);
+  border: none;
+  color: white;
+}
+/* Buttons */
+.btn-primary {
+  background: linear-gradient(to right, #00bcd4, #0097a7);
+  border: none;
+  color: white;
+}
+
+.btn-primary:hover {
+  background: linear-gradient(to right, #0097a7, #00796b);
+}
+
+.btn-outline-primary {
+  color: #00bcd4;
+  border-color: #00bcd4;
+}
+
+.btn-outline-primary:hover {
+  background-color: #00bcd4;
+  color: white;
+}
+
+
+/* Header */
+header {
+  background-color: #0d47a1;
+  color: white;
+  box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+}
+
+.carousel-caption {
+  background: rgba(0, 76, 95, 0.5);
+  border-radius: 12px;
+  padding: 20px;
+}
+
+.carousel-caption h5 {
+  font-size: 2rem;
+  font-weight: bold;
+  color: #fff;
+}
+
+.carousel-caption p {
+  color: #eee;
+}
+
+/* start SECTION 7: Class Attendance Progress */
+
+/* SECTION 7: Class Attendance Progress */
+
+.progress-circle-wrap {
+  text-align: center;
+  margin-bottom: 1rem;
+}
+
+.progress-circle {
+  width: 100px;
+  height: 100px;
+  border-radius: 50%;
+  line-height: 100px;
+  font-size: 24px;
+  font-weight: bold;
+  color: #fff;
+  margin: 0 auto;
+  position: relative;
+  background: conic-gradient(#007bff 0% 100%, #e0e0e0 100% 100%);
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+  transition: background 0.5s ease;
+}
+
+.progress-circle.present {
+  background: conic-gradient(#28a745 0% 100%, #e0e0e0 100% 100%);
+}
+
+/* Different colors if you want */
+.progress-circle.present.class1 {
+  background: conic-gradient(#28a745 0% 100%, #e0e0e0 100% 100%);
+}
+.progress-circle.present.class2 {
+  background: conic-gradient(#ffc107 0% 100%, #e0e0e0 100% 100%);
+}
+.progress-circle.present.class3 {
+  background: conic-gradient(#dc3545 0% 100%, #e0e0e0 100% 100%);
+}
+
+.progress-circle span {
+  position: absolute;
+  width: 100%;
+  text-align: center;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  user-select: none;
+  pointer-events: none;
+}
+
+.progress-circle-wrap p {
+  margin-top: 0.5rem;
+  font-weight: 600;
+  color: #333;
+  font-size: 1rem;
+}
+
+.container.py-5 {
+  max-width: 1140px;
+  margin: 0 auto;
+  padding-left: 15px;
+  padding-right: 15px;
+}
+
+.p-4.bg-white.shadow.rounded {
+  background-color: #fff;
+  box-shadow: 0 0 10px rgba(0,0,0,0.1);
+  border-radius: 8px;
+  padding: 1.5rem;
+  height: 100%;
+}
+
+@media (max-width: 767px) {
+  .progress-circle {
+    width: 80px;
+    height: 80px;
+    line-height: 80px;
+    font-size: 20px;
+  }
+}
+
+
+/*End SECTION 7: Class-wise Student Result Summary*/
+
+
+
+/* SECTION 8: Class-wise Student Result Summary */
+
+.circular-chart {
+  max-width: 80px;
+  max-height: 80px;
+  transform: rotate(-90deg);
+}
+
+.circle-bg {
+  fill: none;
+  stroke: #eee;
+  stroke-width: 3.8;
+}
+
+.circle-progress {
+  fill: none;
+  stroke-width: 3.8;
+  stroke-linecap: round;
+  stroke-dasharray: 100, 100; /* total length in percentage */
+  stroke-dashoffset: 100;     /* start fully hidden */
+  transition: stroke-dashoffset 1.4s ease-out;
+}
+
+.circular-chart.blue .circle-progress {
+  stroke: #007bff;
+}
+
+.circular-chart.green .circle-progress {
+  stroke: #28a745;
+}
+
+.circular-chart.red .circle-progress {
+  stroke: #dc3545;
+}
+
+.circle p {
+  margin-top: 8px;
+  font-weight: bold;
+}
+
+
+/* end section 8*/
+
+/* Start ACADEMIC SECTION STYLES */
+
+#academics { background: #fff; }
+
+#academics .filter-btn.active {
+  background: linear-gradient(90deg,#00bcd4,#00796b);
+  color: #fff;
+  border: none;
+  box-shadow: 0 6px 18px rgba(0,188,212,0.14);
+}
+
+#academics .card {
+  border-radius: 12px;
+  overflow: hidden;
+}
+
+#academics .card-img-top {
+  height: 180px;
+  object-fit: cover;
+}
+
+/* small visual flourish for list */
+#academics ul li { margin-bottom: 6px; }
+
+/* End ACADEMIC SECTION STYLES */
+
+
+
+
+/* SECTION 9: College Function Highlights */
+
+header {
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+}
+
+/*<!-- End SECTION 9: College Function Highlights -->*/
+
+
+
+/* --- start Online Admission Form Section Styles with animations & responsiveness --- */
+
+#admission-form {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  animation: fadeIn 1s ease forwards;
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(20px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+#admission-form .form-label {
+  font-weight: 600;
+  color: #198754; /* Bootstrap success green */
+  transition: color 0.3s ease;
+}
+
+#admission-form .form-label:hover {
+  color: #146c43;
+}
+
+#admission-form h2 {
+  font-family: 'Poppins', sans-serif;
+  letter-spacing: 1px;
+  margin-bottom: 2rem;
+  text-shadow: 1px 1px 4px rgba(25, 135, 84, 0.3);
+}
+
+#admission-form h4 {
+  border-left: 5px solid #198754;
+  padding-left: 12px;
+  margin-bottom: 1.2rem;
+  font-weight: 700;
+  color: #198754;
+  transition: border-color 0.3s ease;
+}
+
+#admission-form h4:hover {
+  border-color: #146c43;
+}
+
+#admission-form .card {
+  border-radius: 12px;
+  background: #fff;
+  padding: 2rem;
+  box-shadow: 0 6px 15px rgba(25, 135, 84, 0.2);
+  transition: box-shadow 0.3s ease;
+}
+
+#admission-form .card:hover {
+  box-shadow: 0 8px 25px rgba(25, 135, 84, 0.35);
+}
+
+#admission-form input[type="text"],
+#admission-form input[type="email"],
+#admission-form input[type="tel"],
+#admission-form input[type="date"],
+#admission-form input[type="time"],
+#admission-form input[type="file"],
+#admission-form select,
+#admission-form textarea {
+  border-radius: 8px;
+  border: 1.5px solid #ced4da;
+  padding: 10px 12px;
+  transition: border-color 0.3s ease, box-shadow 0.3s ease;
+  font-size: 1rem;
+}
+
+#admission-form input[type="text"]:focus,
+#admission-form input[type="email"]:focus,
+#admission-form input[type="tel"]:focus,
+#admission-form input[type="date"]:focus,
+#admission-form input[type="time"]:focus,
+#admission-form input[type="file"]:focus,
+#admission-form select:focus,
+#admission-form textarea:focus {
+  border-color: #198754;
+  box-shadow: 0 0 8px rgba(25, 135, 84, 0.4);
+  outline: none;
+}
+
+#admission-form hr {
+  border-top: 2px solid #198754;
+  opacity: 0.25;
+  margin-top: 2rem;
+  margin-bottom: 2rem;
+}
+
+#admission-form button.btn-primary {
+  background-color: #198754;
+  border: none;
+  font-weight: 600;
+  border-radius: 8px;
+  padding: 10px 25px;
+  transition: background-color 0.3s ease, transform 0.2s ease;
+  box-shadow: 0 3px 10px rgba(25, 135, 84, 0.3);
+}
+
+#admission-form button.btn-primary:hover {
+  background-color: #146c43;
+  transform: translateY(-2px);
+  box-shadow: 0 5px 15px rgba(25, 135, 84, 0.5);
+}
+
+#admission-form button.btn-success {
+  background-color: #20c997;
+  border: none;
+  font-weight: 600;
+  border-radius: 8px;
+  padding: 10px 25px;
+  transition: background-color 0.3s ease, transform 0.2s ease;
+  box-shadow: 0 3px 10px rgba(32, 201, 151, 0.3);
+}
+
+#admission-form button.btn-success:hover {
+  background-color: #198754;
+  transform: translateY(-2px);
+  box-shadow: 0 5px 15px rgba(25, 135, 84, 0.5);
+}
+
+/* Responsive tweaks */
+@media (max-width: 767px) {
+  #admission-form .card {
+    padding: 1.5rem;
+  }
+}
+
+@media (max-width: 575px) {
+  #admission-form .row.g-3 > [class*='col-md-'] {
+    flex: 0 0 100%;
+    max-width: 100%;
+  }
+  #admission-form button {
+    width: 100%;
+  }
+}
+
+/* ---End Online Admission Form Section Styles with animations & responsiveness --- */
+
+
+
+/* Start SECTION 11 Notice Board Section */
+
+#notice-board {
+  padding: 50px 0;
+  background-color: #f9f9f9;
+}
+
+#notice-board .card {
+  background: #fff;
+  border-radius: 10px;
+  overflow: hidden;
+  box-shadow: 0 4px 8px rgb(0 0 0 / 0.1);
+  transition: transform 0.3s ease-in-out, box-shadow 0.3s ease-in-out;
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+}
+
+#notice-board .card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.15);
+}
+
+#notice-board .card img {
+  width: 100%;
+  height: 180px;
+  object-fit: cover;
+  border-bottom: 1px solid #ddd;
+}
+
+#notice-board .card-body {
+  padding: 15px;
+  flex-grow: 1;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+
+#notice-board .card-title {
+  font-size: 1.25rem;
+  font-weight: 600;
+  margin-bottom: 0.75rem;
+  color: #2c3e50;
+}
+
+#notice-board .card-text {
+  font-size: 1rem;
+  color: #555;
+  flex-grow: 1;
+}
+
+#notice-board .btn-read-more {
+  background-color: #007bff;
+  color: white;
+  border: none;
+  padding: 10px 15px;
+  border-radius: 5px;
+  font-weight: 600;
+  text-align: center;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+  margin-top: 15px;
+  text-decoration: none;
+}
+
+#notice-board .btn-read-more:hover {
+  background-color: #0056b3;
+}
+
+/* Responsive */
+
+@media (max-width: 767px) {
+  #notice-board .card img {
+    height: 150px;
+  }
+}
+
+/* End SECTION 11 Notice Board Section */
+
+
+
+
+/* =====Start TIMELINE STYLES ===== */
+
+
+.timeline {
+  position: relative;
+  padding-left: 30px;
+  border-left: 3px solid #00bcd4;
+}
+
+.timeline-item {
+  position: relative;
+  margin-bottom: 40px;
+}
+
+.timeline-date {
+  position: absolute;
+  left: -130px;
+  top: 0;
+  width: 100px;
+  text-align: right;
+  font-weight: bold;
+  color: #00bcd4;
+}
+
+.timeline-content {
+  background: #fff;
+  padding: 15px 20px;
+  border-radius: 8px;
+  border-left: 5px solid #00bcd4;
+}
+
+.timeline-content h5 {
+  margin-bottom: 5px;
+}
+
+.timeline-content p {
+  margin: 0;
+}
+
+@media (max-width: 768px) {
+  .timeline {
+    padding-left: 15px;
+    border: none;
+  }
+
+  .timeline-date {
+    position: relative;
+    left: 0;
+    text-align: left;
+    margin-bottom: 5px;
+  }
+}
+
+/* =====End TIMELINE STYLES ===== */
+
+
+
+
+
+/* Start CONTACT SECTION STYLES */
+#contact .card {
+  border-radius: 12px;
+}
+
+#contact .form-control {
+  border-radius: 8px;
+}
+
+#contact .btn-primary {
+  background: linear-gradient(90deg, #00bcd4, #00796b);
+  border: none;
+}
+
+.map-container iframe {
+  border-radius: 12px;
+}
+
+/* End CONTACT SECTION STYLES */
+
+
+
+
+
+.summary-box {
+  background-color: #f8f9fa;
+  padding: 20px;
+  border-radius: 15px;
+  box-shadow: 0 0 8px rgba(0,0,0,0.05);
+}
+.summary-box h5 {
+  font-weight: 600;
+}
+.summary-count {
+  font-size: 28px;
+  font-weight: bold;
+  color: #198754;
+}
+
+.class-box {
+  background-color: #fff;
+  border-radius: 15px;
+  box-shadow: 0 0 10px rgba(0,0,0,0.1);
+}
+
+.circle-progress {
+  position: relative;
+  width: 100px;
+  height: 100px;
+}
+
+.circle-progress svg {
+  width: 100px;
+  height: 100px;
+  transform: rotate(-90deg);
+}
+
+circle {
+  fill: none;
+  stroke-width: 10;
+  stroke: #eee;
+}
+
+.animated-circle {
+  stroke: #0d6efd;
+  stroke-dasharray: 283;
+  stroke-dashoffset: 283;
+  transition: stroke-dashoffset 1s ease-out;
+}
+
+.animated-circle.success {
+  stroke: #28a745;
+}
+
+.animated-circle.fail {
+  stroke: #dc3545;
+}
+
+.circle-progress .number {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  font-weight: bold;
+  font-size: 14px;
+}
+
+
+
+
+
+/* Cards */
+.dashboard-card {
+  background-color: white;
+  border: 1px solid #dfefff;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.05);
+}
+
+.dashboard-card:hover {
+  box-shadow: 0 4px 15px rgba(0,191,255,0.3);
+  transform: scale(1.02);
+}
+
+.card-icon {
+  font-size: 40px;
+}
+
+.card-title {
+  font-size: 1.2rem;
+  font-weight: 600;
+}
+
+.card-buttons .btn {
+  margin: 2px;
+}
+form label {
+  font-weight: 500;
+}
+
+/* Form Fields */
+form input, form select {
+  border: 1px solid #ccddee;
+  border-radius: 8px;
+}
+
+form button:hover {
+  box-shadow: 0 4px 10px rgba(0, 128, 0, 0.2);
+  transform: translateY(-1px);
+  transition: 0.3s ease;
+}
+.nav-pills .nav-link {
+  border-radius: 50px;
+  padding: 10px 25px;
+  margin: 0 8px;
+  font-weight: 500;
+}
+
+.nav-pills .nav-link.active {
+  background-color: #dc3545;
+}
+
+.tab-content form input,
+.tab-content form select {
+  border-radius: 8px;
+}
+.sidebar {
+  position: sticky;
+  top: 20px;
+  max-height: 90vh;
+  overflow-y: auto;
+  border-left: 5px solid #00bcd4;
+}
+
+.sidebar h4 {
+  font-size: 1.2rem;
+}
+
+.sidebar ul {
+  padding-left: 0;
+}
+
+.sidebar li {
+  font-size: 0.95rem;
+}
+section ul li {
+  font-size: 1rem;
+  margin-bottom: 8px;
+  transition: all 0.3s ease;
+}
+
+/* About List */
+section ul li:hover {
+  color: #00bcd4;
+  transform: translateX(5px);
+}
+
+*/ Start Academic Calendar / Important Dates */
+
+
+.calendar-card {
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+.calendar-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 8px 20px rgba(0,0,0,0.15);
+}
+
+
+/* Start Academic Calendar / Important Dates */
+
+
+/* Start SECTION 10: Photo & Video Gallery */
+
+.gallery-grid {
+  cursor: pointer;
+}
+
+.gallery-item {
+  position: relative;
+  overflow: hidden;
+  border-radius: 8px;
+  box-shadow: 0 4px 8px rgb(0 0 0 / 0.1);
+  transition: transform 0.3s ease;
+}
+
+.gallery-item img {
+  width: 100%;
+  height: auto;
+  display: block;
+  object-fit: cover;
+}
+
+.gallery-item:hover {
+  transform: scale(1.05);
+}
+
+.video-item .play-button {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  font-size: 48px;
+  color: rgba(255,255,255,0.8);
+  text-shadow: 0 0 10px rgba(0,0,0,0.7);
+  pointer-events: none;
+}
+
+/* Lightbox Styles */
+.lightbox {
+  position: fixed;
+  z-index: 1050;
+  left: 0; top: 0;
+  width: 100vw; height: 100vh;
+  background: rgba(0,0,0,0.85);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 1rem;
+}
+
+.lightbox-content {
+  max-width: 90vw;
+  max-height: 90vh;
+  border-radius: 10px;
+  overflow: hidden;
+  background: #000;
+}
+
+.lightbox-content img, 
+.lightbox-content iframe {
+  width: 100%;
+  height: 100%;
+  display: block;
+  border: none;
+}
+
+.lightbox .close {
+  position: absolute;
+  top: 1rem;
+  right: 1rem;
+  font-size: 2.5rem;
+  color: white;
+  cursor: pointer;
+  user-select: none;
+}
+
+/* End SECTION 10: Photo & Video Gallery */
+
+
+
+/* Start Footer SECTION  */
+
+.footer {
+  background: linear-gradient(to right, #002f4b, #005c97);
+}
+
+.footer a.footer-link {
+  color: #aadfff;
+}
+
+.footer a.footer-link:hover {
+  color: #ffffff;
+}
+
+.social-icon img {
+  transition: transform 0.3s ease;
+}
+
+.social-icon img:hover {
+  transform: scale(1.2);
+}
+/* End Footer SECTION  */
+
+
+/* MARKSHEET STYLING */
+
+    .header {
+      text-align: center;
+      margin-bottom: 30px;
+      position: relative;
+      font-weight: 700;
+      font-size: 28px;
+      letter-spacing: 1.5px;
+      user-select: none;
+    }
+
+    .header img {
+      width: 60px;
+      height: 60px;
+      position: absolute;
+      top: -10px;
+      left: 50%;
+      transform: translateX(-50%);
+      border-radius: 50%;
+      border: 3px solid #007bff;
+      background: white;
+      padding: 5px;
+    }
+
+    .exam-name {
+      text-align: center;
+      font-size: 20px;
+      font-weight: 600;
+      margin-bottom: 20px;
+      color: #0056b3;
+    }
+
+    .student-info {
+      margin-bottom: 20px;
+      font-size: 16px;
+      line-height: 1.5;
+    }
+
+    .student-info span {
+      font-weight: 600;
+    }
+
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      margin-bottom: 25px;
+    }
+
+    table, th, td {
+      border: 1px solid #aaa;
+    }
+
+    th, td {
+      padding: 10px 12px;
+      text-align: center;
+      font-size: 15px;
+    }
+
+    th {
+      background-color: #007bff;
+      color: white;
+    }
+
+    tfoot td {
+      font-weight: 700;
+      font-size: 16px;
+      background-color: #f1f1f1;
+    }
+
+    .signatures {
+      display: flex;
+      justify-content: space-between;
+      margin-top: 50px;
+    }
+
+    .signature-box {
+      width: 45%;
+      border-top: 2px solid #333;
+      padding-top: 5px;
+      font-weight: 600;
+      text-align: center;
+      color: #555;
+      user-select: none;
+    }
+
+    /* Responsive */
+    @media (max-width: 480px) {
+      body {
+        padding: 10px;
+        max-width: 100%;
+      }
+      .header {
+        font-size: 22px;
+      }
+      .header img {
+        width: 50px;
+        height: 50px;
+        top: 0;
+      }
+    }

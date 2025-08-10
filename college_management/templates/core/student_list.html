@@ -1,0 +1,23 @@
+{% extends 'core/base.html' %}
+{% block title %}Students - {{ site_info.site_name }}{% endblock %}
+
+{% block content %}
+<h1>Students</h1>
+<div class="row">
+  {% for student in students %}
+  <div class="col-md-3 mb-3 text-center">
+    {% if student.photo %}
+    <img src="{{ student.photo.url }}" alt="{{ student.name }}" class="img-thumbnail mb-2" style="max-height:150px;">
+    {% endif %}
+    <h5>{{ student.name }}</h5>
+    <p>ID: {{ student.student_id }}</p>
+    <p>Department: {{ student.department }}</p>
+    <p>Bus Number: {{ student.bus_number }}</p>
+    <p>Arrival Time: {{ student.arrival_time }}</p>
+    <p>Departure Time: {{ student.departure_time }}</p>
+  </div>
+  {% empty %}
+  <p>No students available.</p>
+  {% endfor %}
+</div>
+{% endblock %}

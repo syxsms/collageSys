@@ -1,0 +1,21 @@
+{% extends 'core/base.html' %}
+{% block title %}Teachers - {{ site_info.site_name }}{% endblock %}
+
+{% block content %}
+<h1>Teachers</h1>
+<div class="row">
+  {% for teacher in teachers %}
+  <div class="col-md-3 mb-3 text-center">
+    {% if teacher.photo %}
+    <img src="{{ teacher.photo.url }}" alt="{{ teacher.name }}" class="img-thumbnail mb-2" style="max-height:150px;">
+    {% endif %}
+    <h5>{{ teacher.name }}</h5>
+    <p>{{ teacher.department }}</p>
+    <p>Email: {{ teacher.email }}</p>
+    <p>Phone: {{ teacher.phone }}</p>
+  </div>
+  {% empty %}
+  <p>No teachers available.</p>
+  {% endfor %}
+</div>
+{% endblock %}

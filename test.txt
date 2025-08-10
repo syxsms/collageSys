@@ -1,0 +1,222 @@
+<!-- Start SECTION 8: Class-wise Student Result Summary -->
+<section class="container py-5 text-center" id="section-8">
+  <h2 class="fw-bold mb-4 text-success">Class-wise Result Overview</h2>
+
+  <!-- Total Summary (keeps your original) -->
+  <div class="row mb-5">
+    <div class="col-md-4">
+      <div class="summary-box bg-light p-4 rounded shadow">
+        <h4>Total Students</h4>
+        <h2 class="text-primary fw-bold">300</h2>
+      </div>
+    </div>
+    <div class="col-md-4">
+      <div class="summary-box bg-light p-4 rounded shadow">
+        <h4>Successful Students</h4>
+        <h2 class="text-success fw-bold">240</h2>
+      </div>
+    </div>
+    <div class="col-md-4">
+      <div class="summary-box bg-light p-4 rounded shadow">
+        <h4>Unsuccessful Students</h4>
+        <h2 class="text-danger fw-bold">60</h2>
+      </div>
+    </div>
+  </div>
+
+  <!-- Search Form for Marksheet -->
+  <div class="mb-5">
+    <h4 class="text-primary mb-3">Search Student Marksheet</h4>
+    <form id="marksheet-search-form" class="row g-3 justify-content-center">
+      <div class="col-md-3">
+        <input type="text" id="studentName" class="form-control" placeholder="Student Name" required />
+      </div>
+      <div class="col-md-2">
+        <input type="number" id="rollNumber" class="form-control" placeholder="Roll Number" required />
+      </div>
+      <div class="col-md-2">
+        <select id="classSelect" class="form-select" required>
+          <option value="" disabled selected>Select Class</option>
+          <option>Class 6</option>
+          <option>Class 7</option>
+          <option>Class 8</option>
+          <option>Class 9</option>
+          <option>Class 10</option>
+        </select>
+      </div>
+      <div class="col-md-2">
+        <select id="sectionSelect" class="form-select" required>
+          <option value="" disabled selected>Select Section</option>
+          <option>A</option>
+          <option>B</option>
+          <option>C</option>
+          <option>D</option>
+        </select>
+      </div>
+      <div class="col-md-1">
+        <button type="submit" class="btn btn-success w-100">Search</button>
+      </div>
+    </form>
+  </div>
+
+  <!-- Placeholder for marksheet results -->
+  <div id="marksheet-result" class="bg-white p-4 rounded shadow" style="display:none; max-width:760px; margin:auto; text-align:left;">
+    <div id="marksheet-frame" style="border: 2px solid #198754; padding: 20px;">
+      <!-- College Name -->
+      <h3 class="text-center text-success mb-3" id="marksheet-college">XYZ College</h3>
+
+      <!-- College Logo Centered -->
+      <div class="text-center mb-3">
+        <!-- replace src with your logo path -->
+        <img id="marksheet-logo" src="https://via.placeholder.com/100x100.png?text=Logo" alt="College Logo" style="width:100px; height:auto;">
+      </div>
+
+      <!-- Exam and Student Info -->
+      <div class="mb-4">
+        <h5 id="marksheet-exam"><strong>Exam:</strong> First Term Examination</h5>
+        <h5><strong>Student Name:</strong> <span id="marksheet-student-name"></span></h5>
+        <h5><strong>Class:</strong> <span id="marksheet-class"></span> <strong>Section:</strong> <span id="marksheet-section"></span></h5>
+        <h5><strong>Roll Number:</strong> <span id="marksheet-roll"></span></h5>
+      </div>
+
+      <!-- Marksheet Table -->
+      <table class="table table-bordered">
+        <thead class="table-success">
+          <tr>
+            <th>Subject</th>
+            <th>Marks Obtained</th>
+            <th>Total Marks</th>
+            <th>Grade</th>
+          </tr>
+        </thead>
+        <tbody id="marksheet-subjects">
+          <!-- Rows inserted dynamically -->
+        </tbody>
+        <tfoot>
+          <tr>
+            <th>Total</th>
+            <th id="total-marks-obtained">0</th>
+            <th id="total-marks">0</th>
+            <th id="overall-grade">N/A</th>
+          </tr>
+        </tfoot>
+      </table>
+
+      <!-- Signature Spaces -->
+      <div class="d-flex justify-content-between mt-5">
+        <div>
+          <p><strong>Parent's Signature</strong></p>
+          <div style="border-bottom: 1px solid #000; width: 150px; height: 40px;"></div>
+        </div>
+        <div>
+          <p><strong>Class Teacher's Signature</strong></p>
+          <div style="border-bottom: 1px solid #000; width: 150px; height: 40px;"></div>
+        </div>
+      </div>
+    </div>
+
+    <button id="download-pdf-btn" class="btn btn-primary mt-4 w-100">Download Marksheet PDF</button>
+  </div>
+
+  <!-- (Your class cards remain below; omitted from snippet to keep focus) -->
+</section>
+<!-- End SECTION 8 -->
+
+//start section 8
+document.addEventListener("DOMContentLoaded", function () {
+
+// Example dataset
+const students = [
+  {
+    name: "John Doe",
+    roll: 1,
+    class: "Class 9",
+    section: "A",
+    exam: "First Term Examination",
+    subjects: [
+      { name: "Mathematics", obtained: 85, total: 100, grade: "A" },
+      { name: "Science", obtained: 78, total: 100, grade: "B+" },
+      { name: "English", obtained: 92, total: 100, grade: "A+" }
+    ]
+  },
+  {
+    name: "Jane Smith",
+    roll: 2,
+    class: "Class 10",
+    section: "B",
+    exam: "Final Examination",
+    subjects: [
+      { name: "Mathematics", obtained: 88, total: 100, grade: "A" },
+      { name: "Science", obtained: 90, total: 100, grade: "A" },
+      { name: "English", obtained: 85, total: 100, grade: "A" }
+    ]
+  }
+];
+
+// Handle form submission
+document.getElementById("marksheet-search-form").addEventListener("submit", function(e) {
+  e.preventDefault();
+
+  const studentName = document.getElementById("studentName").value.trim();
+  const rollNumber = parseInt(document.getElementById("rollNumber").value, 10);
+  const classSelect = document.getElementById("classSelect").value;
+  const sectionSelect = document.getElementById("sectionSelect").value;
+
+  const student = students.find(s =>
+    s.name.toLowerCase() === studentName.toLowerCase() &&
+    s.roll === rollNumber &&
+    s.class === classSelect &&
+    s.section === sectionSelect
+  );
+
+  if (!student) {
+    alert("Student not found");
+    return;
+  }
+
+  // Fill student info
+  document.getElementById("marksheet-student-name").textContent = student.name;
+  document.getElementById("marksheet-roll").textContent = student.roll;
+  document.getElementById("marksheet-class").textContent = student.class;
+  document.getElementById("marksheet-section").textContent = student.section;
+  document.getElementById("marksheet-exam").innerHTML = `<strong>Exam:</strong> ${student.exam}`;
+
+  // Fill subjects
+  const tbody = document.getElementById("marksheet-subjects");
+  tbody.innerHTML = "";
+  let totalObtained = 0;
+  let totalMarks = 0;
+
+  student.subjects.forEach(sub => {
+    totalObtained += sub.obtained;
+    totalMarks += sub.total;
+
+    tbody.innerHTML += `
+      <tr>
+        <td>${sub.name}</td>
+        <td>${sub.obtained}</td>
+        <td>${sub.total}</td>
+        <td>${sub.grade}</td>
+      </tr>
+    `;
+  });
+
+  document.getElementById("total-marks-obtained").textContent = totalObtained;
+  document.getElementById("total-marks").textContent = totalMarks;
+  document.getElementById("overall-grade").textContent = calculateGrade(totalObtained / totalMarks * 100);
+
+  // Show the marksheet
+  document.getElementById("marksheet-result").style.display = "block";
+});
+
+// Simple grade calculator
+function calculateGrade(percentage) {
+  if (percentage >= 90) return "A+";
+  if (percentage >= 80) return "A";
+  if (percentage >= 70) return "B";
+  if (percentage >= 60) return "C";
+  if (percentage >= 50) return "D";
+  return "F";
+}
+});
+//end section 8
